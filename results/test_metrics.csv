@@ -1,0 +1,5 @@
+model,best_params,cv_roc_auc,support_vectors,accuracy,precision,recall,f1,roc_auc
+"linear SVM, all 30 features",{'C': 0.1},0.994,52,0.982,1.0,0.952,0.976,0.996
+"rbf SVM, all 30 features","{'C': 100, 'gamma': 0.001}",0.996,43,0.974,1.0,0.929,0.963,0.996
+"linear SVM, top 8 features",{'C': 1},0.986,67,0.974,1.0,0.929,0.963,0.998
+"rbf SVM, top 8 features","{'C': 10, 'gamma': 0.01}",0.985,77,0.956,0.974,0.905,0.938,0.997
